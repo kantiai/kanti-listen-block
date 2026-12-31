@@ -8,7 +8,7 @@ A "Listen to this post" button with an English voice that runs in your visitor's
 
 ## Quick start
 
-1. Download `kanti-listen-block-1.0.1.zip` from the [latest release](https://github.com/kantiai/kanti-listen-block/releases/latest).
+1. Download `kanti-listen-block-1.0.2.zip` from the [latest release](https://github.com/kantiai/kanti-listen-block/releases/latest).
 2. In WordPress Admin, open **Plugins > Add New > Upload Plugin**, choose the file and activate it.
 3. Add the block **Listen to this post (Kanti Tiny)** to a post, a page, or the Single Posts template.
 
