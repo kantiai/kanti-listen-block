@@ -3,12 +3,12 @@ Contributors: kantiai
 Tags: text to speech, tts, audio, accessibility, voice
 Requires at least: 6.4
 Tested up to: 7.2
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 Requires PHP: 7.4
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-A "Listen to this post" button with an English voice that runs in your visitor's browser. 254 KB, no API key, no monthly fee.
+A "Listen to this post" button with an English voice that runs in your visitor's browser. No API key, no monthly fee.
 
 == Description ==
 
@@ -18,7 +18,7 @@ Let visitors listen to your posts. Add one block, and a button reads the post al
 
 **Why this one**
 
-* The voice and its engine are 254 KB together. They are inside the plugin and load only when a visitor presses the button.
+* The voice and its engine are one file of 355 KB. It is inside the plugin and loads only when a visitor presses the button.
 * The speech is made in the visitor's browser. Your server does no work and stores no audio files.
 * There is no account, no API key, no word limit and no monthly fee.
 * The text of your posts is sent to nobody. The plugin contacts no outside service.
@@ -63,15 +63,19 @@ Yes. In a block theme, add the block to the Single Posts template in the Site Ed
 
 A current version of Chrome, Edge, Firefox or Safari. It uses WebAssembly and Web Audio.
 
-= Where is the source code of the .wasm file? =
+= Where is the source code of the .wasm files? =
 
-At https://github.com/kantiai/kanti-sdk in the folders `addons/engine` and `addons/core/wasm`. Run `addons/core/wasm/build.sh` to build it. The engine is Apache-2.0, which fits GPL version 3.
+At https://github.com/kantiai/kanti-sdk in the folders `addons/engine` and `addons/core/wasm`. Run `addons/core/wasm/build.sh` to build `kanti.wasm`. `kanti-simd.wasm` is the same source with `-O3 -msimd128 -DKT_WASM_FAST=2` in place of `-Oz`. The engine is Apache-2.0, which fits GPL version 3.
 
 == Screenshots ==
 
 1. The button on a post while it is reading.
 
 == Changelog ==
+
+= 1.0.3 =
+* Much faster: the voice uses the vector instructions that today's browsers offer. In our test on a Mac it made speech at least seven times as fast.
+* Dates, times with seconds, ratios, fractions, math signs, prices, web and network addresses, units and more accented letters are read better.
 
 = 1.0.2 =
 * "Dr. Lee" and "St. Mary" are read in one breath.
