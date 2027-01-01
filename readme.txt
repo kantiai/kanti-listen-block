@@ -3,7 +3,7 @@ Contributors: kantiai
 Tags: text to speech, tts, audio, accessibility, voice
 Requires at least: 6.4
 Tested up to: 7.2
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 Requires PHP: 7.4
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -72,6 +72,10 @@ At https://github.com/kantiai/kanti-sdk in the folders `addons/engine` and `addo
 1. The button on a post while it is reading.
 
 == Changelog ==
+
+= 1.0.4 =
+* Short lines are right again that the last version read worse: 10-20kg, a time of 45:30, the CPU's fan, Schedule IV.
+* "Page 1/10" is "one of ten", and "The answer is no. 3 tries left." keeps its "no".
 
 = 1.0.3 =
 * Much faster: the voice uses the vector instructions that today's browsers offer. In our test on a Mac it made speech at least seven times as fast.
